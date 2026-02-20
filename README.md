@@ -5,7 +5,7 @@
 ### Clone the Repository
 
 git clone <your-repository-url>  
-cd emi-store  
+cd emi-webpage  
 
 ### Backend Setup
 
